@@ -7,7 +7,7 @@ export const profile = {
   phone: "+420 607 714 499",
   phoneHref: "tel:+420607714499",
   github: "https://github.com/c0mbit",
-  linkedin: "https://www.linkedin.com/in/oleksandr-holovanov-8978863a5/",
+  linkedin: "https://www.linkedin.com/in/oleksandr-holovanov",
   resumePath: "/Oleksandr_Holovanov_Resume.pdf",
   resumeFileName: "Oleksandr_Holovanov_Resume.pdf",
 } as const;
