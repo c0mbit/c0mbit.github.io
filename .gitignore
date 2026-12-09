@@ -1,3 +1,8 @@
 node_modules
 dist
 *.tsbuildinfo
+.gemini/
+AGENTS.md
+GEMINI.md
+BUILD_PROGRESS.md
+Security
